@@ -1,7 +1,5 @@
 <div align="center">
 
-![Web Development Lab Record](assets/banner.svg)
-
 ### 🧱 Five practicals, one step at a time: from a plain HTML page to a full portfolio 🚀
 
 ![HTML5](https://img.shields.io/badge/HTML5-111a24?style=for-the-badge&logo=html5&logoColor=ffd343)
@@ -26,11 +24,11 @@ This is my **Web Development practical lab record**. It has five tasks built in 
 
 | # | Project | What it does | Tech |
 |---|---------|--------------|------|
-| 1 | 👋 [Introduction Page](1-introduction/index.html) | A page about me with photo, lists and links | HTML |
-| 2 | 📝 [Student Registration Form](2-registration/registration.html) | A form with a table of students | HTML |
-| 3 | 🎓 [College Webpage](3-college/index.html) | A styled page with a hover menu | HTML, CSS |
-| 4 | 🧮 [Simple Calculator](4-calculator/index.html) | Add, subtract, multiply and divide | HTML, CSS, JS |
-| 5 | 🌐 [Personal Portfolio](portfolio/index.html) | My final project, linking all the others | HTML, CSS, JS |
+| 1 | 👋 [Introduction Page](https://github.com/paritosh-cmd/Web-Development-Project/tree/main/Basic%20HTML%20-%20My%20Introduction%20Page) | A page about me with photo, lists and links | HTML |
+| 2 | 📝 [Student Registration Form](https://github.com/paritosh-cmd/Web-Development-Project/tree/main/Advanced%20HTML%20-Student%20Registration%20Form) | A form with a table of students | HTML |
+| 3 | 🎓 [College Webpage](https://github.com/paritosh-cmd/Web-Development-Project/tree/main/CSS%20-%20My%20College%20Webpage) | A styled page with a hover menu | HTML, CSS |
+| 4 | 🧮 [Simple Calculator](https://github.com/paritosh-cmd/Web-Development-Project/tree/main/JavaScript%20-%20Simple%20Calculator) | Add, subtract, multiply and divide | HTML, CSS, JS |
+| 5 | 🌐 [Personal Portfolio](https://github.com/paritosh-cmd/Web-Development-Project/tree/main/Personal%20Portfolio%20Website) | My final project, linking all the others | HTML, CSS, JS |
 
 ## 📁 Folder structure
 
@@ -64,5 +62,5 @@ git clone https://github.com/YOUR-USERNAME/lab-record.git
 
 ## 📬 Connect with me
 
-[![GitHub](https://img.shields.io/badge/GitHub-ffd343?style=for-the-badge&logo=github&logoColor=111a24)](https://github.com/YOUR-USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-4b8bbe?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+[![GitHub](https://img.shields.io/badge/GitHub-ffd343?style=for-the-badge&logo=github&logoColor=111a24)](https://github.com/paritosh-cmd)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-4b8bbe?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paritosh-627a0842b?utm_source=share_via&utm_content=profile&utm_medium=member_android)
