@@ -50,7 +50,7 @@ lab-record/
 3. Open its HTML file in your browser.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/lab-record.git
+git clone https://github.com/paritosh-cmd/lab-record.git
 ```
 
 ## 💡 What I learned
